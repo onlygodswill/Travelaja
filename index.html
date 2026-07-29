@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travelaja - Explore the world with a smile</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+ 
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased overflow-x-hidden">
+
+
+  <!-- HERO SECTION -->
+  
+  <header
+    class="relative min-h-[100svh] flex flex-col justify-between bg-cover bg-center bg-no-repeat text-white px-4 sm:px-6 md:px-16 lg:px-24 py-4 sm:py-6"
+    style="background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.3)), url(../travel/images/hero\ image.png);">
+
+    <!-- NAVBAR -->
+    <nav class="relative flex flex-wrap items-center justify-between w-full z-20 py-2 gap-3 px-1 sm:px-0">
+      <!-- Logo Container -->
+      <div class="text-2xl sm:text-3xl tracking-wide">
+        travelaja
+      </div>
+
+      <!-- Mobile Controls -->
+      <input type="checkbox" id="menu-toggle" class="peer hidden" />
+      <div class="flex items-center gap-3 md:hidden">
+        <div class="flex items-center space-x-2 font-medium bg-black/20 px-3 py-1.5 rounded-full text-sm">
+          <span class="w-4 h-3 bg-red-600 border border-white inline-block relative">
+            <span class="absolute inset-x-0 bottom-0 top-1/2 bg-white"></span>
+          </span>
+          <span>ID</span>
+          <i class="fa-solid fa-chevron-down text-xs opacity-80"></i>
+        </div>
+
+        <label for="menu-toggle"
+          class="cursor-pointer rounded-full border border-white/20 bg-white/10 p-2 text-xl text-white transition-colors hover:bg-white/20 hover:text-emerald-400"
+          aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </label>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div class="hidden peer-checked:flex absolute left-0 right-0 top-full mt-2 flex-col rounded-2xl border border-white/10 bg-[#1e4636] p-4 space-y-3 font-medium text-sm shadow-xl z-20 md:hidden">
+        <a href="#" class="hover:text-emerald-400 py-1 transition-colors border-b border-white/5">Home</a>
+        <a href="#" class="opacity-80 hover:opacity-100 hover:text-emerald-400 py-1 transition-colors border-b border-white/5">Discover</a>
+        <a href="#" class="opacity-80 hover:opacity-100 hover:text-emerald-400 py-1 transition-colors border-b border-white/5">Services</a>
+        <a href="#" class="opacity-80 hover:opacity-100 hover:text-emerald-400 py-1 transition-colors border-b border-white/5">News</a>
+      </div>
+
+      <!-- Desktop Traditional Inline Menu -->
+      <div class="hidden md:flex items-center space-x-8 font-medium">
+        <a href="#" class="hover:text-emerald-400 transition-colors">Home</a>
+        <a href="#" class="opacity-80 hover:opacity-100 hover:text-emerald-400 transition-colors">Discover</a>
+        <a href="#" class="opacity-80 hover:opacity-100 hover:text-emerald-400 transition-colors">Services</a>
+        <a href="#" class="opacity-80 hover:opacity-100 hover:text-emerald-400 transition-colors">News</a>
+      </div>
+
+      <!-- Language Picker -->
+      <div class="hidden md:flex items-center space-x-2 font-medium bg-black/20 px-3 py-1.5 rounded-full text-sm">
+        <span class="w-4 h-3 bg-red-600 border border-white inline-block relative">
+          <span class="absolute inset-x-0 bottom-0 top-1/2 bg-white"></span>
+        </span>
+        <span>ID</span>
+        <i class="fa-solid fa-chevron-down text-xs opacity-80"></i>
+      </div>
+    </nav>
+
+
+    <!-- HERO CONTENT -->
+    <div class="flex-1 flex flex-col items-center justify-center text-center max-w-4xl mx-auto my-8 sm:my-12 z-10 px-1 sm:px-0">
+      <h1 class="text-3xl sm:text-4xl md:text-6xl lg:text-6xl  mb-4 sm:mb-6 tracking-tight drop-shadow-md">
+        Explore the world with a smile
+      </h1>
+      <p class="text-sm md:text-base lg:text-lg max-w-3xl opacity-90 leading-relaxed font-light drop-shadow px-1 sm:px-0">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut aliquam, purus sit amet luctus venenatis,
+        lectus magna fringilla urna, porttitor rhoncus dolor purus non enim praesent elementum facilisis leo.
+      </p>
+    </div>
+
+    <!-- SEARCH WIDGET -->
+    <div
+      class="w-full max-w-5xl mx-auto bg-white text-gray-700 rounded-2xl md:rounded-half p-2 sm:p-3 shadow-xl mb-6 sm:mb-12 translate-y-0 sm:translate-y-6 z-10 border border-gray-100">
+      <div
+        class="grid grid-cols-1 md:grid-cols-4 gap-3 md:gap-0 items-center justify-between text-left divide-y md:divide-y-0 md:divide-x divide-gray-200">
+
+        <!-- Input 1: Destination -->
+        <div class="flex items-center space-x-3 px-6 py-2">
+          <i class="fa-solid fa-location-dot text-gray-800 text-lg"></i>
+          <div class="w-full">
+            <input type="text" placeholder="City or Destination"
+              class="w-full font-medium text-gray-800 placeholder-gray-400 bg-transparent border-none outline-none focus:ring-0">
+          </div>
+        </div>
+
+        <!-- Input 2: Date -->
+        <div class="flex items-center space-x-3 px-3 sm:px-6 py-2">
+          <div class="w-full">
+            <input type="text" placeholder="Date of stay"
+              class="w-full font-medium text-gray-800 placeholder-gray-400 bg-transparent border-none outline-none focus:ring-0">
+          </div>
+        </div>
+
+        <!-- Input 3: Persons -->
+        <div class="flex items-center space-x-3 px-3 sm:px-6 py-2">
+          <div class="w-full">
+            <input type="text" placeholder="Person"
+              class="w-full font-medium text-gray-800 placeholder-gray-400 bg-transparent border-none outline-none focus:ring-0">
+          </div>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="px-1 sm:px-3 py-1 flex justify-end items-center">
+          <button
+            class="w-full md:w-auto bg-[#2b936e] hover:bg-[#217355] text-white font-medium px-6 sm:px-8 py-3 sm:py-4 rounded-xl md:rounded-full flex items-center justify-center space-x-3 transition-colors shadow-sm text-sm sm:text-base">
+            <span>Find Trip Now</span>
+            <i class="fa-solid fa-magnifying-glass text-sm"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+
+  <!-- ABOUT / STATISTICS SECTION -->
+
+  <section
+    class="max-w-7xl mx-auto px-4 sm:px-6 md:px-16 lg:px-24 py-16 sm:py-24 md:py-32 grid grid-cols-1 lg:grid-cols-12 gap-10 sm:gap-16 items-center">
+
+    <!-- IMAGE COLLAGE -->
+    <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
+      <!-- First Pill Image -->
+      <div class="sm:col-span-5 h-[220px] sm:h-[350px] md:h-[450px] overflow-hidden rounded-[40px] sm:rounded-[80px_80px_80px_80px]">
+        <img src="../travel/images/travelers point 1.png" alt="Mountain Trek" class="w-full h-full object-cover">
+      </div>
+      <!-- Second Pill Image -->
+      <div class="sm:col-span-3 h-[180px] sm:h-[300px] md:h-[380px] overflow-hidden rounded-[40px_0px_40px_40px] sm:rounded-[80px_0px_80px_80px] mt-0 sm:mt-16">
+        <img src="../travel/images/travelers point 2.png" alt="Venice Canal" class="w-full h-full object-cover">
+      </div>
+      <!-- Third Oval Image -->
+      <div class="sm:col-span-4 h-[220px] sm:h-[320px] md:h-[420px] overflow-hidden rounded-full">
+        <img src="../travel/images/travelers point 3.png" alt="Suspension Bridge" class="w-full h-full object-cover">
+      </div>
+    </div>
+
+    <!-- TEXT CONTENT & STATS -->
+    <div class="lg:col-span-6">
+      <span class="text-[#2b936e] font-bold text-sm tracking-wider uppercase block mb-3">Travelers Point</span>
+      <h2 class="text-3xl md:text-4xl font-bold text-slate-800 mb-6 leading-tight">
+        We help to find your dream place
+      </h2>
+      <p class="text-gray-500 leading-relaxed text-sm md:text-base mb-10">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis,
+        lectus magna fringilla urna, porttitor rhoncus dolor purus non enim praesent elementum facilisis leo,
+        vel fringilla est ullamcorper eget nulla facilisi
+      </p>
+
+      <!-- Stats Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-y-8 sm:gap-x-12">
+        <div>
+          <h3 class="text-3xl font-extrabold text-[#113e21] mb-1">100+</h3>
+          <p class="text-gray-500 text-sm font-medium">Holiday Package</p>
+        </div>
+        <div>
+          <h3 class="text-3xl font-extrabold text-[#113e21] mb-1">172</h3>
+          <p class="text-gray-500 text-sm font-medium">Hotels</p>
+        </div>
+        <div>
+          <h3 class="text-3xl font-extrabold text-[#113e21] mb-1">68</h3>
+          <p class="text-gray-500 text-sm font-medium">Elite Transportation</p>
+        </div>
+        <div>
+          <h3 class="text-3xl font-extrabold text-[#113e21] mb-1">32M+</h3>
+          <p class="text-gray-500 text-sm font-medium">we help to find your dream place</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <!-- TOP DESTINATIONS SECTION -->
+  
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 md:px-16 lg:px-24 py-12 sm:py-16 bg-white rounded-3xl shadow-sm border border-gray-100">
+    <div class="text-center mb-8 sm:mb-12">
+      <span class="text-[#2b936e] font-bold text-sm tracking-wider uppercase block mb-2">Top Destination</span>
+      <h2 class="text-3xl font-bold text-slate-800">Discover your love</h2>
+    </div>
+
+    <!-- DESTINATION CARDS -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+
+      <!-- Card 1 -->
+      <div
+        class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100/80 p-4 transition-transform hover:-translate-y-1">
+        <div class="rounded-xl overflow-hidden h-52 mb-4">
+          <img src="../travel/images/top destination (1).png" alt="Komodo" class="w-full h-full object-cover">
+        </div>
+        <h3 class="font-bold text-lg text-slate-800 mb-4 px-1">Taman Nasional Komodo</h3>
+        <div class="flex items-center justify-between px-1 text-sm">
+          <span class="font-bold text-[#2b936e]">Rp. 7,5jt</span>
+          <span class="text-gray-400 flex items-center space-x-1.5">
+            <i class="fa-solid fa-paper-plane text-xs transform -rotate-45"></i>
+            <span>7 days for trips</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div
+        class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100/80 p-4 transition-transform hover:-translate-y-1">
+        <div class="rounded-xl overflow-hidden h-52 mb-4">
+          <img src="../travel/images/top destination (2).png" alt="Komodo" class="w-full h-full object-cover">
+        </div>
+        <h3 class="font-bold text-lg text-slate-800 mb-4 px-1">Taman Nasional Komodo</h3>
+        <div class="flex items-center justify-between px-1 text-sm">
+          <span class="font-bold text-[#2b936e]">Rp. 7,5jt</span>
+          <span class="text-gray-400 flex items-center space-x-1.5">
+            <i class="fa-solid fa-paper-plane text-xs transform -rotate-45"></i>
+            <span>7 days for trips</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+
+      <div
+        class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100/80 p-4 transition-transform hover:-translate-y-1">
+        <div class="rounded-xl overflow-hidden h-52 mb-4">
+          <img src="../travel/images/top destination (3).png" alt="Komodo" class="w-full h-full object-cover">
+        </div>
+        <h3 class="font-bold text-lg text-slate-800 mb-4 px-1">Taman Nasional Komodo</h3>
+        <div class="flex items-center justify-between px-1 text-sm">
+          <span class="font-bold text-[#2b936e]">Rp. 7,5jt</span>
+          <span class="text-gray-400 flex items-center space-x-1.5">
+            <i class="fa-solid fa-paper-plane text-xs transform -rotate-45"></i>
+            <span>7 days for trips</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div
+        class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100/80 p-4 transition-transform hover:-translate-y-1">
+        <div class="rounded-xl overflow-hidden h-52 mb-4">
+          <img src="../travel/images/top destination (4).png" alt="Komodo" class="w-full h-full object-cover">
+        </div>
+        <h3 class="font-bold text-lg text-slate-800 mb-4 px-1">Taman Nasional Komodo</h3>
+        <div class="flex items-center justify-between px-1 text-sm">
+          <span class="font-bold text-[#2b936e]">Rp. 7,5jt</span>
+          <span class="text-gray-400 flex items-center space-x-1.5">
+            <i class="fa-solid fa-paper-plane text-xs transform -rotate-45"></i>
+            <span>7 days for trips</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div
+        class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100/80 p-4 transition-transform hover:-translate-y-1">
+        <div class="rounded-xl overflow-hidden h-52 mb-4">
+          <img src="../travel/images/top destination (5).png" alt="Komodo" class="w-full h-full object-cover">
+        </div>
+        <h3 class="font-bold text-lg text-slate-800 mb-4 px-1">Taman Nasional Komodo</h3>
+        <div class="flex items-center justify-between px-1 text-sm">
+          <span class="font-bold text-[#2b936e]">Rp. 7,5jt</span>
+          <span class="text-gray-400 flex items-center space-x-1.5">
+            <i class="fa-solid fa-paper-plane text-xs transform -rotate-45"></i>
+            <span>7 days for trips</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div
+        class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100/80 p-4 transition-transform hover:-translate-y-1">
+        <div class="rounded-xl overflow-hidden h-52 mb-4">
+          <img src="../travel/images/top destination (6).png" alt="Komodo" class="w-full h-full object-cover">
+        </div>
+        <h3 class="font-bold text-lg text-slate-800 mb-4 px-1">Taman Nasional Komodo</h3>
+        <div class="flex items-center justify-between px-1 text-sm">
+          <span class="font-bold text-[#2b936e]">Rp. 7,5jt</span>
+          <span class="text-gray-400 flex items-center space-x-1.5">
+            <i class="fa-solid fa-paper-plane text-xs transform -rotate-45"></i>
+            <span>7 days for trips</span>
+          </span>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+
+  <!-- TESTIMONIALS SECTION -->
+  
+<section class="w-full bg-gray-50 py-10 sm:py-16 md:py-20 lg:py-24 px-4 sm:px-6 md:px-16 lg:px-24">
+  <div class="max-w-7xl mx-auto">
+    
+    <!-- SECTION HEADING -->
+    <div class="text-center mb-8 sm:mb-14 lg:mb-16">
+      <span class="text-[#2b936e] font-bold text-xs sm:text-sm tracking-wider uppercase block mb-1.5 sm:mb-2">Testimonial</span>
+      <h2 class="text-2xl sm:text-3xl font-bold text-slate-800 tracking-tight">What they say about us</h2>
+    </div>
+
+    <!-- TESTIMONIAL GRID -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+      
+      <!-- Card 1 -->
+      <div class="bg-white md:bg-transparent p-5 sm:p-6 rounded-2xl md:rounded-none shadow-sm md:shadow-none flex flex-col justify-between border border-gray-100/50 md:border-none">
+        <div class="flex items-center space-x-3 sm:space-x-4 mb-3 sm:mb-4">
+          <img src="../travel/images/travelers point 1.png" alt="Angelina Simple" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover">
+          <h4 class="font-bold text-slate-800 text-sm sm:text-base">Angelina Simple</h4>
+        </div>
+        <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-[#2b936e] p-5 sm:p-6 text-white rounded-2xl md:rounded-none flex flex-col justify-between shadow-md md:shadow-lg">
+        <div class="flex items-center space-x-3 sm:space-x-4 mb-3 sm:mb-4">
+          <img src="../travel/images/travelers point 2.png" alt="Viola Natalie" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover border-2 border-white/20">
+          <h4 class="font-bold text-white text-sm sm:text-base">Viola Natalie</h4>
+        </div>
+        <p class="text-white/90 text-xs sm:text-sm leading-relaxed">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white md:bg-transparent p-5 sm:p-6 rounded-2xl md:rounded-none shadow-sm md:shadow-none flex flex-col justify-between border border-gray-100/50 md:border-none">
+        <div class="flex items-center space-x-3 sm:space-x-4 mb-3 sm:mb-4">
+          <img src="../travel/images/travelers point 3.png" alt="Robert John K." class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover">
+          <h4 class="font-bold text-slate-800 text-sm sm:text-base">Robert John K.</h4>
+        </div>
+        <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis
+        </p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white md:bg-transparent p-5 sm:p-6 rounded-2xl md:rounded-none shadow-sm md:shadow-none flex flex-col justify-between border border-gray-100/50 md:border-none">
+        <div class="flex items-center space-x-3 sm:space-x-4 mb-3 sm:mb-4">
+          <img src="../travel/images/top destination (5).png" alt="Anggi Nani" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover">
+          <h4 class="font-bold text-slate-800 text-sm sm:text-base">Anggi Nani</h4>
+        </div>
+        <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis
+        </p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-white md:bg-transparent p-5 sm:p-6 rounded-2xl md:rounded-none shadow-sm md:shadow-none flex flex-col justify-between border border-gray-100/50 md:border-none">
+        <div class="flex items-center space-x-3 sm:space-x-4 mb-3 sm:mb-4">
+          <img src="../travel/images/travelers point 1.png" alt="Graham Suryo J" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover">
+          <h4 class="font-bold text-slate-800 text-sm sm:text-base">Graham Suryo J</h4>
+        </div>
+        <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis
+        </p>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="bg-white md:bg-transparent p-5 sm:p-6 rounded-2xl md:rounded-none shadow-sm md:shadow-none flex flex-col justify-between border border-gray-100/50 md:border-none">
+        <div class="flex items-center space-x-3 sm:space-x-4 mb-3 sm:mb-4">
+          <img src="../travel/images/travelers point 2.png" alt="Bagas G Natfi" class="w-10 h-10 sm:w-12 sm:h-12 rounded-full object-cover">
+          <h4 class="font-bold text-slate-800 text-sm sm:text-base">Bagas G Natfi</h4>
+        </div>
+        <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- FOOTER SECTION -->
+<footer class="bg-[#1e4636] text-white/80 py-10 sm:py-16 px-4 sm:px-6 md:px-16 lg:px-24 w-full">
+  <div class="max-w-7xl mx-auto">
+    <!-- FOOTER GRID -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-8">
+      
+      <!-- BRAND INFO -->
+      <div class="space-y-4 sm:space-y-6 lg:col-span-4">
+        <h3 class="text-2xl sm:text-3xl font-semibold text-white tracking-wide">travelaja</h3>
+        <p class="text-xs sm:text-sm leading-relaxed text-white/70 max-w-sm">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor rhoncus dolor purus non enim praesent elementum facilisis leo, vel
+        </p>
+        <div class="space-y-2 sm:space-y-3 pt-2">
+          <h5 class="text-white font-semibold text-xs sm:text-sm">Ikuti Kami</h5>
+          <div class="flex items-center space-x-4 text-lg sm:text-xl text-white">
+            <a href="#" class="hover:text-emerald-400 transition-colors" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="hover:text-emerald-400 transition-colors" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="hover:text-emerald-400 transition-colors" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="hover:text-emerald-400 transition-colors" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+            <a href="#" class="hover:text-emerald-400 transition-colors" aria-label="Github"><i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div class="space-y-3 sm:space-y-4 lg:col-span-2 lg:col-start-6">
+        <h4 class="text-white font-bold text-sm sm:text-base tracking-wider">Links</h4>
+        <ul class="space-y-2 text-xs sm:text-sm text-white/70">
+          <li><a href="#" class="hover:text-white transition-colors">Discover</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Special Deals</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Services</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Community</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+        </ul>
+      </div>
+
+      <!-- SERVICES -->
+      <div class="space-y-3 sm:space-y-4 lg:col-span-2">
+        <h4 class="text-white font-bold text-sm sm:text-base tracking-wider">Services</h4>
+        <ul class="space-y-2 text-xs sm:text-sm text-white/70">
+          <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Blog & Articles</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Term and Condition</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="space-y-4 lg:col-span-3">
+        <h4 class="text-white font-bold text-sm sm:text-base tracking-wider">Contact</h4>
+        <ul class="space-y-3 text-xs sm:text-sm text-white/70">
+          <li class="leading-relaxed">
+            <span class="block text-white/50 text-[10px] uppercase font-semibold tracking-wider mb-0.5">Address</span>
+            Jl.Codelaras No.205A Kediri, Pare AG17
+          </li>
+          <li>
+            <span class="block text-white/50 text-[10px] uppercase font-semibold tracking-wider mb-0.5">Phone</span>
+            123 456 7890
+          </li>
+          <li>
+            <span class="block text-white/50 text-[10px] uppercase font-semibold tracking-wider mb-0.5">Email</span>
+            <span class="break-all">myagungperdana@gmail.com</span>
+          </li>
+          <li class="leading-relaxed">
+            <span class="block text-white/50 text-[10px] uppercase font-semibold tracking-wider mb-0.5">Maps</span>
+          
+          </li>
+        </ul>
+      </div>    
+    </div>
+  </div>
+</body>
